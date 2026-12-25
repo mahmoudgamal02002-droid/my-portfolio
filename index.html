@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بورتفوليو محمود جمال</title>
+<meta name="claude:search" content="صفحة بورتفوليو شخصية لكاتب محتوى ومتخصص سيو كونتنت بخبرة سنة ونصف. تعرض الخبرات في شركتين، وخدمات كتابة سكريبتات الريلز وبوستات السوشيال ميديا ومقالات السيو ومحتوى المنتجات وصفحات المتاجر على سلة وزد ووردبريس، ومعرض أعمال بشرح كل عمل، وقسم نتائج بالأرقام، وأزرار تواصل عبر واتساب ولينكدإن وجيميل. بدرجات البنفسجي ومناسبة للموبايل.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* layout idea: dark violet hero band, then pale lavender sections with white cards */
+  --p950:#1d0b38; --p900:#2a1250; --p800:#3b1a6b; --p700:#4f2a8c;
+  --p600:#6d3fc0; --p500:#8b5cf6; --p300:#c4b5fd; --p200:#ddd3fb; --p100:#ede9fe; --p50:#f7f4ff;
+  --ink:#1b1033; --muted:#5d5278; --card:#ffffff;
+  --font:'Cairo','Segoe UI',Tahoma,system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+img{max-width:100%}
+body{font-family:var(--font);background:var(--p50);color:var(--ink);line-height:1.8;font-size:16px;padding-bottom:84px}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{text-wrap:balance;line-height:1.35}
+.wrap{max-width:1040px;margin-inline:auto;padding-inline:20px}
+:focus-visible{outline:3px solid var(--p500);outline-offset:3px;border-radius:8px}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(29,11,56,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(196,181,253,.15)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:12px}
+.brand{color:#fff;font-weight:800;font-size:18px;white-space:nowrap}
+.brand b{color:var(--p300)}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{color:var(--p200);font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;white-space:nowrap;transition:background .2s,color .2s}
+.nav a:hover{background:rgba(196,181,253,.16);color:#fff}
+@media (max-width:560px){.brand{display:none}.nav{width:100%;justify-content:space-between}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">محمود <b>جمال</b></a>
+    <nav class="nav" aria-label="أقسام الصفحة">
+      <a href="#about">نبذة</a>
+      <a href="#experience">الخبرة</a>
+      <a href="#services">خدماتي</a>
+      <a href="#work">أعمالي</a>
+      <a href="#results">النتائج</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{background:radial-gradient(900px 420px at 85% 0%,rgba(139,92,246,.35),transparent 60%),linear-gradient(180deg,var(--p950),var(--p800));color:#fff;padding:44px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:center}
+.eyebrow{display:inline-block;color:var(--p300);font-weight:700;font-size:14px;border:1px solid rgba(196,181,253,.4);padding:4px 14px;border-radius:999px;margin-bottom:16px}
+.hero h1{font-size:clamp(28px,5.2vw,46px);font-weight:800;margin-bottom:14px}
+.hero h1 span{color:var(--p300)}
+.hero p.lead{color:var(--p200);font-size:clamp(15.5px,2.3vw,18px);max-width:35em;margin-bottom:26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:14px;font-weight:700;font-size:15px;transition:transform .2s,background .2s;border:1px solid transparent}
+.btn svg{width:22px;height:22px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn.wa{background:#128a43;color:#fff;box-shadow:0 8px 22px rgba(18,138,67,.35)}
+.btn.wa svg{background:#25d366;border-radius:50%;padding:3px;width:30px;height:30px;color:#fff}
+.btn.in{background:#fff;color:var(--p800)}
+.btn.gm{background:transparent;color:#fff;border-color:rgba(196,181,253,.55)}
+.btn.gm:hover{background:rgba(196,181,253,.14)}
+.photo-col{display:flex;justify-content:center}
+.frame{position:relative;width:min(290px,70vw);aspect-ratio:4/5;border-radius:28px;padding:5px;background:linear-gradient(145deg,var(--p300),var(--p600) 55%,var(--p800));box-shadow:0 24px 50px rgba(0,0,0,.4);border:0;cursor:pointer;display:block}
+.frame::after{content:"";position:absolute;inset:-14px 18px 18px -14px;border:2px solid rgba(196,181,253,.35);border-radius:32px;z-index:-1}
+.frame .inner{width:100%;height:100%;border-radius:24px;overflow:hidden;background:var(--p900);display:grid;place-items:center}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;display:block}
+.ph{display:grid;gap:10px;place-items:center;color:var(--p200);text-align:center;padding:16px}
+.ph .ini{width:96px;height:96px;border-radius:50%;background:linear-gradient(145deg,var(--p600),var(--p500));display:grid;place-items:center;font-size:34px;font-weight:800;color:#fff}
+.ph small{font-size:13px;color:var(--p300)}
+@media (max-width:760px){
+  .hero{padding:30px 0 44px}
+  .hero .wrap{grid-template-columns:1fr;text-align:center}
+  .photo-col{order:-1}
+  .hero p.lead{margin-inline:auto}
+  .cta{justify-content:center}
+  .btn{flex:1 1 140px;justify-content:center}
+}
+</style>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>محتوى عربي <span>يتصدر نتائج جوجل</span> ويجذب جمهورك على السوشيال ميديا</h1>
+      <p class="lead">أكتب مقالات سيو ومحتوى منتجات وصفحات متاجر على سلة وزد ووردبريس، إلى جانب سكريبتات ريلز وبوستات سوشيال ميديا بصياغة تناسب هوية كل براند وجمهوره.</p>
+      <div class="cta">
+        <a class="btn wa" href="https://wa.me/201200472930" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm4.52 11.99c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.16-.48-.29Z"/></svg>
+          واتساب
+        </a>
+        <a class="btn in" href="https://www.linkedin.com/in/mahmoud-gamal-9054a423" target="_blank" rel="noopener" aria-label="حسابي على لينكدإن">
+          <svg viewBox="0 0 24 24" fill="#0a66c2" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+          لينكدإن
+        </a>
+        <a class="btn gm" href="mailto:mahmoudgamal19071@gmail.com" aria-label="راسلني على جيميل">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ea4335" d="M2 6.5 12 13.5 22 6.5V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v.5Z"/><path fill="#c5221f" d="M2 6.5V18a2 2 0 0 0 2 2h2V9.2L2 6.5Z"/><path fill="#fbbc04" d="M22 6.5V18a2 2 0 0 1-2 2h-2V9.2l4-2.7Z"/></svg>
+          جيميل
+        </a>
+      </div>
+    </div>
+    <div class="photo-col">
+      <button class="frame" id="photoBtn" type="button" aria-label="صورة محمود جمال">
+        <span class="inner" id="photoInner">
+          <span class="ph" id="photoPh"><span class="ini">م ج</span></span>
+        </span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec{padding:56px 0}
+.sec h2{font-size:clamp(24px,4vw,32px);font-weight:800;color:var(--p800);margin-bottom:8px}
+.sec .sub{color:var(--muted);margin-bottom:28px;max-width:40em}
+.bar{display:block;width:52px;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--p500),var(--p300));margin-bottom:16px}
+.about{background:#fff;border:1px solid var(--p100);border-radius:24px;padding:34px;box-shadow:0 10px 30px rgba(79,42,140,.07)}
+.about .lead2{font-size:clamp(19px,3vw,24px);font-weight:700;color:var(--p800);line-height:1.6;max-width:30em;margin-bottom:14px}
+.about p{color:var(--muted);font-size:16.5px;max-width:46em}
+.about p+p{margin-top:10px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px;padding-top:22px;border-top:1px solid var(--p100)}
+.fact b{display:block;color:var(--p600);font-size:13px;font-weight:800;margin-bottom:2px}
+.fact span{color:var(--ink);font-size:15.5px;font-weight:600}
+@media (max-width:760px){.about{padding:22px 18px}.facts{grid-template-columns:1fr;gap:14px}}
+</style>
+<section class="sec" id="about">
+  <div class="wrap">
+    <span class="bar"></span>
+    <h2>نبذة عني</h2>
+    <p class="sub">كاتب محتوى ومتخصص سيو كونتنت، بخبرة سنة ونصف.</p>
+    <div class="about">
+      <p class="lead2">أنا محمود جمال، أكتب محتوى يساعد جمهورك على العثور عليك، ويمنحه سبباً للبقاء والتفاعل.</p>
+      <p>أبدأ ببحث الكلمات المفتاحية وفهم ما يبحث عنه العميل، ثم أبني مقالات ومحتوى منتجات وصفحات متاجر بعناوين واضحة ولغة طبيعية، تخدم القارئ ومحركات البحث معاً.</p>
+      <p>وعلى السوشيال ميديا أكتب سكريبتات الريلز والبوستات بهوكات تلفت الانتباه وصوت يناسب هوية كل براند. أعمل على سلة وزد ووردبريس، وأراجع كل محتوى قبل تسليمه ليكون جاهزاً للنشر.</p>
+      <div class="facts">
+        <div class="fact"><b>التخصص</b><span>سيو كونتنت وسوشيال ميديا</span></div>
+        <div class="fact"><b>المنصات</b><span>سلة · زد · ووردبريس</span></div>
+        <div class="fact"><b>اللغة</b><span>العربية الفصحى والمبسطة</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.exp{display:grid;gap:16px}
+.job{background:#fff;border:1px solid var(--p100);border-radius:22px;padding:22px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;box-shadow:0 10px 26px rgba(79,42,140,.06)}
+.logo{width:84px;height:84px;border-radius:20px;background:#fff;border:1px solid var(--p200);display:grid;place-items:center;overflow:hidden;flex:none}
+.logo img{width:100%;height:100%;object-fit:contain;padding:8px;background:#fff;display:block}
+.logo .mono{font-size:28px;font-weight:800;color:var(--p700)}
+.logo.wide{width:auto;min-width:84px;max-width:200px;padding:6px 12px;box-sizing:border-box}
+.logo.wide img{width:auto;height:100%;max-width:100%;padding:0}
+.logo.cover img{object-fit:cover;object-position:50% 50%;padding:6px}
+.logo.tint{border-color:transparent}
+.logo.tint img{background:transparent}
+.logo.tint .mono{color:#fff}
+.job h3{font-size:19px;color:var(--p800)}
+.roles{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.roles span{font-weight:700;font-size:14px;color:var(--p800);border:1.5px solid var(--p300);border-radius:10px;padding:2px 12px;background:var(--p50)}
+.job .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.badge{font-size:13px;font-weight:700;border-radius:999px;padding:2px 12px;background:var(--p100);color:var(--p700)}
+.badge.now{background:var(--p700);color:#fff}
+.job ul{list-style:none;padding:0;margin-top:12px;display:grid;gap:7px}
+.job li{position:relative;padding-inline-start:22px;color:var(--muted);font-size:15px}
+.job li::before{content:"";position:absolute;inset-inline-start:0;top:.7em;width:9px;height:9px;border-radius:3px;background:var(--p300);transform:rotate(45deg)}
+@media (max-width:560px){.job{grid-template-columns:1fr}.logo{width:72px;height:72px}}
+</style>
+<section class="sec" id="experience" style="padding-top:8px">
+  <div class="wrap">
+    <span class="bar"></span>
+    <h2>الخبرة العملية</h2>
+    <p class="sub">سنة ونصف من العمل الفعلي داخل شركات، كتبت خلالها محتوى لمتاجر وعلامات تجارية مختلفة.</p>
+    <div class="exp" id="exp"></div>
+  </div>
+</section>
+
+<style>
+.services{background:linear-gradient(180deg,var(--p50),var(--p100))}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--card);border:1px solid var(--p100);border-radius:22px;padding:26px;box-shadow:0 10px 30px rgba(79,42,140,.07)}
+.card .ico{width:50px;height:50px;border-radius:15px;background:linear-gradient(145deg,var(--p600),var(--p500));display:grid;place-items:center;margin-bottom:14px}
+.card .ico svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:20px;color:var(--p800);margin-bottom:12px}
+.card ul{list-style:none;padding:0;display:grid;gap:9px}
+.card li{position:relative;padding-inline-start:26px;color:var(--muted);font-size:15.5px}
+.card li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:12px;height:12px;border-radius:4px;background:var(--p300);transform:rotate(45deg) scale(.8)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;align-items:center}
+.chips b{color:var(--p800);margin-inline-end:4px}
+.chip{background:#fff;border:1px solid var(--p200);color:var(--p700);font-weight:700;padding:6px 18px;border-radius:999px;font-size:15px}
+@media (max-width:760px){.grid2{grid-template-columns:1fr}}
+</style>
+<section class="sec services" id="services">
+  <div class="wrap">
+    <span class="bar"></span>
+    <h2>خدماتي</h2>
+    <p class="sub">محتوى مكتوب بعناية لكل مرحلة: من الفكرة والهوك إلى الصفحة التي تظهر في نتائج البحث.</p>
+    <div class="grid2">
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M8 11h6M11 8v6"/></svg></div>
+        <h3>سيو كونتنت وصفحات المتاجر</h3>
+        <ul>
+          <li>مقالات تستهدف الصفحات الأولى في نتائج جوجل</li>
+          <li>كتابة محتوى المنتجات</li>
+          <li>صفحة من نحن واتصل بنا</li>
+          <li>سياسة الاستخدام والخصوصية</li>
+          <li>سياسة الاستبدال والاسترجاع</li>
+          <li>الشروط والأحكام</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3V9Z"/><path d="M8 21h8"/></svg></div>
+        <h3>صناعة المحتوى والسوشيال ميديا</h3>
+        <ul>
+          <li>سكريبتات الريلز والفيديوهات</li>
+          <li>كتابة بوستات السوشيال ميديا</li>
+          <li>صياغة العناوين والهوكات لجذب الانتباه</li>
+          <li>الكابشن والهاشتاجات المناسبة</li>
+          <li>اقتراح أفكار محتوى تناسب طبيعة البراند</li>
+          <li>مراجعة المحتوى قبل النشر والمشاركة في تجهيز المحتوى البصري</li>
+        </ul>
+      </article>
+    </div>
+    <div class="chips">
+      <b>أعمل على:</b>
+      <span class="chip">سلة</span>
+      <span class="chip">زد</span>
+      <span class="chip">ووردبريس</span>
+    </div>
+  </div>
+</section>
+
+<style>
+.works{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.work{background:#fff;border:1px solid var(--p100);border-radius:22px;overflow:hidden;box-shadow:0 10px 28px rgba(79,42,140,.08);display:flex;flex-direction:column;min-width:0}
+.media{aspect-ratio:16/9;background:linear-gradient(145deg,var(--p800),var(--p600));border:0;padding:0;display:grid;place-items:center;width:100%;overflow:hidden}
+button.media{cursor:zoom-in}
+.media.empty{display:flex;flex-direction:column;gap:10px;justify-content:center;align-items:center;cursor:pointer;color:#fff;font-family:inherit;font-size:13.5px;font-weight:700;border:2px dashed rgba(255,255,255,.45);margin:0}
+.media.empty span{background:rgba(255,255,255,.16);border-radius:999px;padding:3px 16px}
+.media img{width:100%;height:100%;object-fit:cover;display:block}
+.media svg{width:58px;height:58px;fill:none;stroke:rgba(255,255,255,.85);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.work .body{padding:20px 22px 22px;display:grid;gap:10px;align-content:start}
+.work .tag{justify-self:start;font-size:12.5px;font-weight:700;color:var(--p700);background:var(--p100);padding:2px 12px;border-radius:999px}
+.work h3{font-size:19px;color:var(--p800)}
+.work p{color:var(--muted);font-size:15px}
+.work h4{font-size:13.5px;color:var(--p600);font-weight:800;margin-top:4px}
+.work ul{list-style:none;padding:0;display:grid;gap:6px}
+.work li{position:relative;padding-inline-start:22px;color:var(--muted);font-size:14.5px}
+.work li::before{content:"";position:absolute;inset-inline-start:0;top:.7em;width:9px;height:9px;border-radius:3px;background:var(--p300);transform:rotate(45deg)}
+.feats{display:flex;flex-wrap:wrap;gap:8px}
+.feats span{background:var(--p50);border:1px solid var(--p200);color:var(--p700);font-size:13px;font-weight:600;padding:3px 12px;border-radius:999px}
+.res{background:var(--p800);color:#fff;border-radius:14px;padding:10px 14px;font-size:14.5px;font-weight:700}
+.res small{display:block;color:var(--p300);font-weight:600;font-size:12.5px}
+.work a.lnk{color:var(--p600);font-weight:700;font-size:14.5px}
+.lb{position:fixed;inset:0;background:rgba(20,8,40,.88);display:none;align-items:center;justify-content:center;z-index:50;padding:18px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:12px}
+.lb button{position:absolute;top:14px;inset-inline-start:14px;background:#fff;color:var(--p800);border:0;border-radius:999px;width:42px;height:42px;font-size:22px;cursor:pointer}
+@media (max-width:760px){.works{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="work">
+  <div class="wrap">
+    <span class="bar"></span>
+    <h2>أعمالي</h2>
+    <p class="sub">نماذج من المحتوى الذي كتبته، مع شرح ما قمت به ومميزات كل عمل.</p>
+    <div class="works" id="works"></div>
+  </div>
+</section>
+
+<style>
+.services+.sec{}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:14px}
+.metric{background:linear-gradient(160deg,var(--p900),var(--p700));color:#fff;border-radius:22px;padding:22px;text-align:center}
+.metric b{display:block;font-size:clamp(28px,5vw,38px);font-weight:800;color:var(--p300);font-variant-numeric:tabular-nums;line-height:1.3}
+.metric strong{display:block;font-size:15.5px;margin-top:2px}
+.metric span{display:block;font-size:13px;color:var(--p200);margin-top:4px}
+.metric.empty b{color:rgba(196,181,253,.5)}
+</style>
+<section class="sec" id="results" style="padding-top:8px">
+  <div class="wrap">
+    <span class="bar"></span>
+    <h2>نتائج بالأرقام</h2>
+    <p class="sub">أرقام حقيقية من المحتوى الذي كتبته بعد نشره.</p>
+    <div class="metrics" id="metrics"></div>
+  </div>
+</section>
+
+<style>
+.contact{background:linear-gradient(160deg,var(--p900),var(--p700));color:#fff;border-radius:28px;padding:36px 28px;text-align:center}
+.contact h2{color:#fff}
+.contact .sub{color:var(--p200);margin-inline:auto}
+.contact .bar{margin-inline:auto}
+.chan{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:8px;text-align:start}
+.ch{display:flex;align-items:center;gap:18px;background:rgba(255,255,255,.1);border:1px solid rgba(196,181,253,.3);border-radius:18px;padding:14px 16px;overflow:hidden;transition:background .2s,transform .2s;min-width:0}
+.ch:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.ch .i{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;flex:none;background:#fff}
+.ch .i svg{width:26px;height:26px}
+.ch .i.wa{background:#25d366;border-radius:50%;width:50px;height:50px}
+.ch .i.wa svg{width:30px;height:30px}
+.ch small{display:block;color:var(--p300);font-size:12.5px}
+.ch strong{display:block;font-size:clamp(11px,3vw,14.5px);white-space:nowrap;direction:ltr;text-align:start;letter-spacing:0}
+.ch>span:last-child{min-width:0}
+footer{padding:26px 0 8px;text-align:center;color:var(--muted);font-size:14px}
+@media (max-width:560px){
+  .sec{padding:40px 0}
+  .wrap{padding-inline:16px}
+  .contact{padding:28px 16px;border-radius:22px}
+  .ch{padding:12px 14px;gap:14px}
+  .ch .i{width:42px;height:42px}
+  .ch .i.wa{width:42px;height:42px}
+  .ch .i.wa svg{width:26px;height:26px}
+  .about,.card,.job{padding:18px}
+  .work .body{padding:16px 16px 18px}
+  .metric{padding:16px 10px}
+}
+.fab{position:fixed;inset-inline-start:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.28);transition:transform .2s}
+.fab:hover{transform:scale(1.07)}
+.fab svg{width:32px;height:32px}
+</style>
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <span class="bar"></span>
+      <h2>خلينا نشتغل مع بعض</h2>
+      <p class="sub">ابعتلي تفاصيل مشروعك أو متجرك وهرد عليك في أقرب وقت.</p>
+      <div class="chan">
+        <a class="ch" href="https://wa.me/201200472930" target="_blank" rel="noopener">
+          <span class="i wa"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm4.52 11.99c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.16-.48-.29Z"/></svg></span>
+          <span><small>واتساب</small><strong>01200472930</strong></span>
+        </a>
+        <a class="ch" href="https://www.linkedin.com/in/mahmoud-gamal-9054a423" target="_blank" rel="noopener">
+          <span class="i"><svg viewBox="0 0 24 24" fill="#0a66c2" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></span>
+          <span><small>لينكدإن</small><strong>mahmoud-gamal</strong></span>
+        </a>
+        <a class="ch" href="mailto:mahmoudgamal19071@gmail.com">
+          <span class="i"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ea4335" d="M2 6.5 12 13.5 22 6.5V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v.5Z"/><path fill="#c5221f" d="M2 6.5V18a2 2 0 0 0 2 2h2V9.2L2 6.5Z"/><path fill="#fbbc04" d="M22 6.5V18a2 2 0 0 1-2 2h-2V9.2l4-2.7Z"/></svg></span>
+          <span><small>جيميل</small><strong>mahmoudgamal19071@gmail.com</strong></span>
+        </a>
+      </div>
+    </div>
+    <footer>© محمود جمال، كاتب محتوى وسيو كونتنت</footer>
+  </div>
+</section>
+
+<a class="fab" href="https://wa.me/201200472930" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm4.52 11.99c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.16-.48-.29Z"/></svg>
+</a>
+<div class="lb" id="lb" role="dialog" aria-label="عرض الصورة"><button type="button" id="lbClose" aria-label="إغلاق">×</button><img id="lbImg" alt=""></div>
+
+<script>
+/* ==================================================================
+   أضف بياناتك هنا فقط (لا تحتاج تعديل أي مكان آخر في الصفحة)
+   ================================================================== */
+var CONFIG = {
+
+  /* صورتك الشخصية: اسم الملف أو رابطه، مثال: "me.jpg" */
+  photo: "images/me.jpg",
+
+  /* الخبرة العملية.
+     bg: لون خلفية مربع اللوجو (نبيتي لمسار وأزرق لأزرق)، اتركه فارغاً ليكون أبيض.
+     roles: المسميات الوظيفية، كل مسمى يظهر منفصلاً.
+     fit: "cover" يملأ المربع بالصورة من المنتصف. pos: موضع الصورة داخل المربع لضبط المارد، مثال "50% 40%" (الأول أفقي والثاني رأسي).
+     wide: true للوجو العريض (أفقي) ليظهر كاملاً بنسبته الأصلية، وتركه للوجو المربع.
+     logo: اسم ملف لوجو الشركة (مثال "azraq.png")، وإن تركته فارغاً يظهر حرف الشركة الأول.
+     points: نقاط اختيارية تشرح ما عملته في الشركة. مثال: points: ["كتابة 40 مقالاً سيو", "..."] */
+  experience: [
+    { company: "مسار", roles: ["SEO Content Writer", "Content Creator"], bg: "#5c1a3a", period: "الوظيفة الحالية", duration: "سنة", current: true,  logo: "https://masaragency.sa/wp-content/uploads/2026/06/Frame-1686551942.png", points: [] },
+    { company: "أزرق", roles: ["SEO Content Writer"], bg: "#1e6fd9", fit: "cover", pos: "50% 50%", period: "سابقاً",           duration: "6 أشهر", current: false, logo: "https://azzrk.com/wp-content/uploads/2024/06/02-e1678609966788-2.png.webp", points: [] }
+  ],
+
+  /* الأعمال. كل عمل: صورة + شرح ما قمت به + المميزات + النتيجة.
+     image: اسم ملف الاسكرين أو رابطه (إن تركته فارغاً تظهر أيقونة جميلة بدلها).
+     icon: video | search | bag | chat | page | bulb
+     did: ما قمت به (نقاط)   features: المميزات (وسوم قصيرة)
+     result: النتيجة (اختيارية)   link: رابط العمل (اختياري) */
+  projects: [
+    {
+      title: "سكريبتات ريلز وفيديوهات", tag: "سوشيال ميديا", icon: "video", image: "images/work-reels.jpg",
+      text: "سكريبتات قصيرة مبنية على هيكل واضح يبدأ بهوك يوقف المتابع عن التمرير.",
+      did: ["كتابة الهوك والمحتوى والدعوة لاتخاذ إجراء", "ضبط طول السكريبت على مدة الفيديو", "مراعاة أسلوب البراند وجمهوره"],
+      features: ["هوك في أول ثوانٍ", "لغة قريبة من الجمهور", "دعوة واضحة لإجراء"],
+      result: "", link: ""
+    },
+    {
+      title: "مقال سيو لجذب الترافيك", tag: "سيو كونتنت", icon: "search", image: "images/work-article.jpg",
+      text: "مقال مبني على بحث كلمات مفتاحية ليظهر في نتائج جوجل ويجذب زيارات مستهدفة.",
+      did: ["بحث الكلمة المفتاحية والكلمات الفرعية", "هيكلة العناوين H1 وH2 وH3", "توزيع الكلمات بطريقة طبيعية وإضافة أسئلة شائعة"],
+      features: ["بنية سيو سليمة", "قراءة سهلة بفقرات وقوائم", "أسئلة شائعة"],
+      result: "مقال متصدر النتيجة الأولى في جوجل", link: ""
+    },
+    {
+      title: "محتوى منتجات لمتاجر سلة وزد", tag: "محتوى منتجات", icon: "bag", image: "images/work-product.jpg",
+      text: "أوصاف منتجات تبرز المميزات والفوائد وتشجع على الشراء وتدعم ظهور المنتج في البحث.",
+      did: ["كتابة وصف المنتج والعنوان والوصف التعريفي", "إبراز المميزات والاستخدامات", "تضمين كلمات البحث المناسبة"],
+      features: ["وصف مقنع", "سيو للمنتج", "أسلوب يناسب المتجر"],
+      result: "وصف منتج في النتيجة الثالثة بالصفحة الأولى", link: ""
+    },
+    {
+      title: "بوستات وكابشن وهاشتاجات", tag: "سوشيال ميديا", icon: "chat", image: "images/work-posts.jpg",
+      text: "بوستات تفاعلية بهوكات وكابشن وهاشتاجات مختارة لتناسب طبيعة كل براند.",
+      did: ["صياغة العناوين والهوكات", "كتابة الكابشن واختيار الهاشتاجات", "اقتراح أفكار محتوى تهم الجمهور المستهدف"],
+      features: ["هوكات جذابة", "هاشتاجات مناسبة", "أفكار متجددة"],
+      result: "", link: ""
+    },
+    {
+      title: "صفحات المتجر التعريفية", tag: "صفحات المتجر", icon: "page", image: "images/work-pages.jpg",
+      text: "صفحات تبني ثقة الزائر وتوضح سياسات المتجر بلغة بسيطة.",
+      did: ["من نحن واتصل بنا", "سياسة الاستخدام والخصوصية", "الاستبدال والاسترجاع والشروط والأحكام"],
+      features: ["لغة واضحة", "تناسب سلة وزد", "تبني الثقة"],
+      result: "", link: ""
+    },
+    {
+      title: "خطة أفكار محتوى للبراند", tag: "استراتيجية", icon: "bulb", image: "images/work-strategy.jpg",
+      text: "أفكار محتوى مرتبطة بهوية البراند واهتمامات جمهوره.",
+      did: ["تحديد الموضوعات التي تهم الجمهور", "اقتراح أفكار تناسب طبيعة البراند", "مراجعة المحتوى قبل النشر"],
+      features: ["مرتبطة بالجمهور", "قابلة للتنفيذ", "تدعم هوية البراند"],
+      result: "", link: ""
+    }
+  ],
+
+  /* الأرقام والنتائج: اكتب الرقم في value (مثال "+25 ألف") وسيظهر مكان الشرطة.
+     note: سطر صغير اختياري تحت العنوان (مثل "خلال 3 أشهر") */
+  metrics: [
+    { value: "", label: "زيارات شهرية", note: "" },
+    { value: "", label: "نمو الترافيك", note: "" },
+    { value: "", label: "كلمات في الصفحة الأولى", note: "" },
+    { value: "", label: "مقالات ومنشورات", note: "" }
+  ]
+};
+
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  function esc(t){ return String(t == null ? '' : t).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+  /* الصورة الشخصية */
+  var inner = $('photoInner');
+  function showPhoto(src){
+    var img = new Image();
+    img.alt = 'محمود جمال';
+    img.onload = function(){ inner.innerHTML = ''; inner.appendChild(img); };
+    img.src = src;
+  }
+  if (CONFIG.photo) showPhoto(CONFIG.photo);
+
+  /* الخبرة */
+  $('exp').innerHTML = CONFIG.experience.map(function(j){
+    var logo = j.logo
+      ? '<img src="' + esc(j.logo) + '"' + (j.pos ? ' style="object-position:' + esc(j.pos) + '"' : '') + ' alt="شعار ' + esc(j.company) + '" data-m="' + esc((j.company || '').charAt(0)) + '">'
+      : '<span class="mono">' + esc((j.company || '').charAt(0)) + '</span>';
+    var pts = (j.points && j.points.length)
+      ? '<ul>' + j.points.map(function(x){ return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '';
+    return '<article class="job"><div class="logo' + (j.bg ? ' tint' : '') + (j.wide ? ' wide' : '') + (j.fit === 'cover' ? ' cover' : '') + '"' + (j.bg ? ' style="background:' + esc(j.bg) + '"' : '') + '>' + logo + '</div><div>' +
+      '<h3>' + esc(j.company) + '</h3><div class="roles">' + (j.roles || []).map(function(r){ return '<span dir="ltr">' + esc(r) + '</span>'; }).join('') + '</div>' +
+      '<div class="meta"><span class="badge' + (j.current ? ' now' : '') + '">' + esc(j.period) + '</span>' +
+      '<span class="badge">' + esc(j.duration) + '</span></div>' + pts + '</div></article>';
+  }).join('');
+  /* لو تعذر تحميل اللوجو يظهر حرف الشركة الأول */
+  Array.prototype.forEach.call(document.querySelectorAll('.logo img'), function(im){
+    im.addEventListener('error', function(){
+      var m = document.createElement('span'); m.className = 'mono'; m.textContent = im.getAttribute('data-m') || '';
+      im.replaceWith(m);
+    });
+  });
+
+  /* الأعمال */
+  var ICONS = {
+    video:  '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3V9Z"/>',
+    search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M8 11h6M11 8v6"/>',
+    bag:    '<path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/>',
+    chat:   '<path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8M8 12h5"/>',
+    page:   '<path d="M7 3h8l4 4v14H7V3Z"/><path d="M15 3v4h4M10 12h6M10 16h6"/>',
+    bulb:   '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3Z"/>'
+  };
+  var worksEl = $('works');
+  worksEl.innerHTML = CONFIG.projects.map(function(p, i){
+    var media = p.image
+      ? '<button class="media" type="button" data-i="' + i + '" aria-label="تكبير الصورة"><img src="' + esc(p.image) + '" alt="' + esc(p.title) + '" loading="lazy"></button>'
+      : '<div class="media empty" aria-hidden="true"><svg viewBox="0 0 24 24">' + (ICONS[p.icon] || ICONS.page) + '</svg></div>';
+    var did = (p.did && p.did.length) ? '<h4>ما قمت به</h4><ul>' + p.did.map(function(x){ return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '';
+    var feats = (p.features && p.features.length) ? '<h4>المميزات</h4><div class="feats">' + p.features.map(function(x){ return '<span>' + esc(x) + '</span>'; }).join('') + '</div>' : '';
+    var res = p.result ? '<div class="res"><small>النتيجة</small>' + esc(p.result) + '</div>' : '';
+    var lnk = p.link ? '<a class="lnk" href="' + esc(p.link) + '" target="_blank" rel="noopener">شاهد العمل ←</a>' : '';
+    return '<article class="work">' + media + '<div class="body">' +
+      (p.tag ? '<span class="tag">' + esc(p.tag) + '</span>' : '') +
+      '<h3>' + esc(p.title) + '</h3>' + (p.text ? '<p>' + esc(p.text) + '</p>' : '') +
+      did + feats + res + lnk + '</div></article>';
+  }).join('');
+
+  /* الأرقام */
+  $('metrics').innerHTML = CONFIG.metrics.map(function(m){
+    return '<div class="metric' + (m.value ? '' : ' empty') + '"><b>' + esc(m.value || '—') + '</b><strong>' + esc(m.label) + '</strong>' +
+      (m.note ? '<span>' + esc(m.note) + '</span>' : '') + '</div>';
+  }).join('');
+
+  /* عرض الاسكرين بحجم كامل */
+  var lb = $('lb'), lbImg = $('lbImg');
+  worksEl.addEventListener('click', function(e){
+    var b = e.target.closest('button.media');
+    if (!b) return;
+    var p = CONFIG.projects[+b.dataset.i];
+    lbImg.src = p.image; lbImg.alt = p.title; lb.classList.add('on');
+  });
+  function closeLb(){ lb.classList.remove('on'); lbImg.removeAttribute('src'); }
+  lb.addEventListener('click', function(e){ if (e.target !== lbImg) closeLb(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeLb(); });
+
+})();
+</script>
+</body>
+</html>
